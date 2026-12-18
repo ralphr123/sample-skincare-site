@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');*{box-sizing:border-box}
+body{margin:0;color:#26342b;background:#fbfaf6;font-family:'DM Sans',sans-serif}
+header,footer{height:76px;padding:0 max(calc((100% - 1160px)/2),6%);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e7e8df}
+.logo{font-size:23px;font-weight:700;letter-spacing:-1.4px;color:#26342b;text-decoration:none}
+.logo span{color:#8c9b75}
+nav{display:flex;gap:30px;align-items:center}
+nav a{color:#344238;text-decoration:none;font-size:14px}
+button{font:inherit}
+nav button{border:0;background:none;color:#344238;font-size:14px}
+.hero{min-height:535px;padding:95px 10% 55px;text-align:center;background:#edf0e7;position:relative}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700;color:#82916e}
+.hero h1{font:500 62px/1.1 'Playfair Display',serif;margin:20px 0}
+.hero h1 em{color:#82916e}
+.hero>p:not(.eyebrow){max-width:480px;margin:0 auto 27px;color:#667067;line-height:1.8}
+.button{display:inline-block;background:#52694e;color:white;text-decoration:none;padding:15px 24px;border-radius:3px;font-size:13px}
+.hero-note{position:absolute;bottom:22px;left:0;right:0;font-size:9px;letter-spacing:2px;color:#899284}
+.shop{max-width:1160px;margin:auto;padding:76px 24px}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}
+.section-head h2,.about h2{font:500 37px 'Playfair Display',serif;margin:8px 0}
+.section-head>span{font-size:13px;color:#788078}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{color:inherit;text-decoration:none}
+.product-image{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:white;padding:6%}
+.card-info{padding:14px 2px;display:flex;justify-content:space-between;font-size:14px}
+.card-info small{color:#788078}
+.about{padding:68px 20px 80px;background:#edf0e7;text-align:center}
+.about h2{font-size:40px}
+.about>p:not(.eyebrow){max-width:600px;margin:20px auto;color:#657064;line-height:1.9}
+.about>span{font:italic 16px 'Playfair Display',serif;color:#82916e}
+footer{border:0;border-top:1px solid #e7e8df;height:90px;font-size:12px;color:#7c857c}
+.detail{max-width:1080px;margin:60px auto 90px;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.detail h1{font:500 48px 'Playfair Display',serif;margin:12px 0}
+.detail .price{font-size:18px}
+.detail p{line-height:1.8;color:#687269}
+.detail .button{border:0;cursor:pointer;margin-top:20px;padding:16px 35px}
+.back{font-size:13px;color:#72816b;text-decoration:none}
+.detail .meta{font-size:12px;color:#8b938a;margin-top:28px}
+
+@media(max-width:700px){nav{gap:14px}
+.hero{padding-top:75px;min-height:500px}
+.hero h1{font-size:48px}
+.section-head{display:block}
+.grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.detail{grid-template-columns:1fr;gap:25px;margin:25px auto 55px}
+footer{padding:0 20px}
+.about{padding-inline:24px}
+}
+
